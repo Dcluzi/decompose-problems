@@ -1,0 +1,13 @@
+interface:
+  display_name: 问题拆解与任务验收
+  short_description: 把开放问题拆成边界明确、可独立执行和低成本验收的 Agent 任务
+  default_prompt: 用 $decompose-problems 拆解我的目标，列清依赖和验收方法，给出第一批能直接交给 Agent 的任务。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
